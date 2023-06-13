@@ -1,13 +1,13 @@
 
 #### Requisitos Funcionais ####
-O usuário cria uma conta
-O usuário procura um grupo de estudos
-O usuário forma grupo de estudos
-O usuário acessa grupos de estudos
-O usuário posta conteúdo educativo
-O usuário pesquisa conteúdo
-O usuário segue usuários
-O usuário responde publicações
+*O usuário cria uma conta
+*O usuário procura um grupo de estudos
+*O usuário forma grupo de estudos
+*O usuário acessa grupos de estudos
+*O usuário posta conteúdo educativo
+*O usuário pesquisa conteúdo
+*O usuário segue usuários
+*O usuário responde publicações
 #
 #### Requisitos Não Funcionais ####
 **Segurança**
