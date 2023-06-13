@@ -1,4 +1,4 @@
-** Requisitos:**
+
 #### Requisitos Funcionais ####
 O usuário cria uma conta
 O usuário procura um grupo de estudos
